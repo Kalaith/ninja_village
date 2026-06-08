@@ -1,0 +1,205 @@
+[
+  {
+    "id": "training_yard",
+    "name": "Training Yard",
+    "description": "Improves mission readiness and helps Haru move from inherited instinct to disciplined service.",
+    "cost": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 8,
+      "influence": 0,
+      "secrecy": 0,
+      "stability": 0,
+      "bloodline_insight": 0,
+      "territorial_aura": 0
+    },
+    "effects": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 0,
+      "influence": 0,
+      "secrecy": 0,
+      "stability": 1,
+      "bloodline_insight": 0,
+      "territorial_aura": 2
+    },
+    "capacity_bonus": 1,
+    "mission_bonus": 2,
+    "starting_level": 0,
+    "max_level": 2
+  },
+  {
+    "id": "infirmary",
+    "name": "Infirmary",
+    "description": "Treats bloodline strain, protects healers, and reduces mission injury pressure.",
+    "cost": {
+      "food": 0,
+      "medicine": 3,
+      "coin": 9,
+      "influence": 0,
+      "secrecy": 0,
+      "stability": 0,
+      "bloodline_insight": 0,
+      "territorial_aura": 0
+    },
+    "effects": {
+      "food": 0,
+      "medicine": 1,
+      "coin": 0,
+      "influence": 0,
+      "secrecy": 0,
+      "stability": 3,
+      "bloodline_insight": 1,
+      "territorial_aura": 0
+    },
+    "capacity_bonus": 1,
+    "mission_bonus": 2,
+    "starting_level": 0,
+    "max_level": 2
+  },
+  {
+    "id": "archive",
+    "name": "Archive",
+    "description": "Preserves techniques and gives bloodline inheritance a legal, scholarly foundation.",
+    "cost": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 10,
+      "influence": 1,
+      "secrecy": 0,
+      "stability": 0,
+      "bloodline_insight": 4,
+      "territorial_aura": 0
+    },
+    "effects": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 0,
+      "influence": 1,
+      "secrecy": 0,
+      "stability": 2,
+      "bloodline_insight": 4,
+      "territorial_aura": 0
+    },
+    "capacity_bonus": 1,
+    "mission_bonus": 2,
+    "starting_level": 0,
+    "max_level": 2
+  },
+  {
+    "id": "house_of_heirs",
+    "name": "House Of Heirs",
+    "description": "A humane hall for adult heir acclimation, identity, tutoring, and family pressure.",
+    "cost": {
+      "food": 2,
+      "medicine": 1,
+      "coin": 12,
+      "influence": 0,
+      "secrecy": 0,
+      "stability": 0,
+      "bloodline_insight": 3,
+      "territorial_aura": 0
+    },
+    "effects": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 0,
+      "influence": 0,
+      "secrecy": 0,
+      "stability": 6,
+      "bloodline_insight": 2,
+      "territorial_aura": 0
+    },
+    "capacity_bonus": 3,
+    "mission_bonus": 2,
+    "starting_level": 0,
+    "max_level": 2
+  },
+  {
+    "id": "defensive_wards",
+    "name": "Defensive Wards",
+    "description": "Reduces raid pressure and turns the protagonist's territorial fantasy into village infrastructure.",
+    "cost": {
+      "food": 0,
+      "medicine": 2,
+      "coin": 10,
+      "influence": 0,
+      "secrecy": 0,
+      "stability": 0,
+      "bloodline_insight": 1,
+      "territorial_aura": 2
+    },
+    "effects": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 0,
+      "influence": 0,
+      "secrecy": 1,
+      "stability": 2,
+      "bloodline_insight": 0,
+      "territorial_aura": 5
+    },
+    "capacity_bonus": 1,
+    "mission_bonus": 3,
+    "starting_level": 0,
+    "max_level": 2
+  },
+  {
+    "id": "council_hall",
+    "name": "Council Hall",
+    "description": "Turns the harem, allies, and heirs into a political household with internal law.",
+    "cost": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 14,
+      "influence": 3,
+      "secrecy": 0,
+      "stability": 0,
+      "bloodline_insight": 0,
+      "territorial_aura": 0
+    },
+    "effects": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 0,
+      "influence": 4,
+      "secrecy": 0,
+      "stability": 5,
+      "bloodline_insight": 0,
+      "territorial_aura": 0
+    },
+    "capacity_bonus": 2,
+    "mission_bonus": 2,
+    "starting_level": 0,
+    "max_level": 1
+  },
+  {
+    "id": "spy_den",
+    "name": "Spy Den",
+    "description": "Gathers rumors, counters origin-village scouts, and unlocks future recruit leads.",
+    "cost": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 9,
+      "influence": 1,
+      "secrecy": 0,
+      "stability": 0,
+      "bloodline_insight": 0,
+      "territorial_aura": 0
+    },
+    "effects": {
+      "food": 0,
+      "medicine": 0,
+      "coin": 0,
+      "influence": 2,
+      "secrecy": 5,
+      "stability": 0,
+      "bloodline_insight": 0,
+      "territorial_aura": 0
+    },
+    "capacity_bonus": 1,
+    "mission_bonus": 3,
+    "starting_level": 0,
+    "max_level": 1
+  }
+]

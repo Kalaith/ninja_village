@@ -1,0 +1,58 @@
+[
+  {
+    "id": "hill_shrine",
+    "name": "Abandoned Hill Shrine",
+    "kind": "Camp",
+    "x": 7,
+    "y": 4,
+    "description": "The first base: broken roofs, old wards, and enough hidden paths to become a real village."
+  },
+  {
+    "id": "rice_town",
+    "name": "Moonfall Rice Town",
+    "kind": "Settlement",
+    "x": 4,
+    "y": 5,
+    "description": "A hungry valley town whose stores can become food, influence, or a dangerous public tie."
+  },
+  {
+    "id": "bandit_road",
+    "name": "Bandit Road",
+    "kind": "Threat",
+    "x": 3,
+    "y": 3,
+    "description": "The toll road that decides whether supplies move quietly or under blades."
+  },
+  {
+    "id": "border_estate",
+    "name": "Border Clan Estate",
+    "kind": "Recruit Lead",
+    "x": 10,
+    "y": 5,
+    "description": "A clan house where marriage politics make bloodline sanctuary immediately practical."
+  },
+  {
+    "id": "watchtower",
+    "name": "Old Watchtower",
+    "kind": "Upgrade Lead",
+    "x": 9,
+    "y": 2,
+    "description": "A ruined lookout that can later become scouting infrastructure."
+  },
+  {
+    "id": "hidden_spring",
+    "name": "Hidden Spring",
+    "kind": "Ritual Site",
+    "x": 6,
+    "y": 6,
+    "description": "The Dawn-Vein rite responds here, turning scandal into the first proof of dynasty."
+  },
+  {
+    "id": "forest_trail",
+    "name": "Forest Trail",
+    "kind": "Approach",
+    "x": 6,
+    "y": 2,
+    "description": "The road from exile to first camp, crossed by scouts, refugees, and hunters."
+  }
+]
